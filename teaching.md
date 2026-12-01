@@ -1,6 +1,6 @@
 ---
 title: Alumni
-permalink: /Teaching/
+permalink: /Alumni/
 header:
   overlay_image: unsplash-gallery-image-2.jpg
 ---
